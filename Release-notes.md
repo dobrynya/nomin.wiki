@@ -27,6 +27,7 @@
 ### Changes
 * Changed the use of dateFormat conversion, details at the conversions page
 * Some components were refactored
+
 ## 1.0.1
 ### Bug fixes
 * Shared context isn't available in another thread
