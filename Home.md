@@ -15,4 +15,5 @@ What can you find here:
 * [Error handling](Error handling)
 * [Using The Nomin Mapper in mappings](Using The Nomin Mapper in mappings)
 * [Automapping facility](Automapping facility)
+* [Introspectors](Introspectors)
 * [Frequently asekd questions](FAQ)
