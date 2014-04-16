@@ -17,4 +17,5 @@ What can you find here:
 * [Automapping facility](Automapping facility)
 * [Introspectors](Introspectors)
 * [Caching mapped instances](Caching mapped instances)
+* [Logging](Logging)
 * [Frequently asekd questions](FAQ)
