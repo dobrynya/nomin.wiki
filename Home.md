@@ -18,5 +18,5 @@ What can you find here:
 * [Introspectors](Introspectors)
 * [Caching mapped instances](Caching mapped instances)
 * [Logging](Logging)
-* [Frequently asekd questions](FAQ)
+* [Frequently asked questions](FAQ)
 * [Release notes](Release notes)
