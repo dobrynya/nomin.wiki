@@ -13,4 +13,6 @@ What can you find here:
 * [Context management](Context management)
 * [Pre and postprocessing](Pre and postprocessing)
 * [Error handling](Error handling)
+* [Using The Nomin Mapper in mappings](Using The Nomin Mapper in mappings)
+* [Automapping facility](Automapping facility)
 * [Frequently asekd questions](FAQ)
