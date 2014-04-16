@@ -27,7 +27,7 @@ a.options[-1] = { if (condition2) new Option2(...) }
 
 If condition1 is false and condition2 is true we get the result as an array/collection with the only Option2 instance. This feature can be applied for writing values because there is no meaning to read elements with a negative index, so an exception will be thrown at runtime.
 
-You can use @TODO LINK hints or dynamic hints to specify needed types.
+You can use [hints](Hints) or dynamic hints to specify needed types.
 
 ```groovy
 a.children = b.details.kids // List<Child> <-> Set<Kid>
