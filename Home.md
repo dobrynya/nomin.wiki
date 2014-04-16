@@ -11,4 +11,5 @@ What can you find here:
 * [Using Object's methods in mappings](Using Object's methods in mappings)
 * [Mapping cases](Mapping cases)
 * [Context management](Context management)
+* [Pre and postprocessing](Pre and postprocessing)
 * [Frequently asekd questions](FAQ)
