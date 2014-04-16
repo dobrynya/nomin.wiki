@@ -6,4 +6,5 @@ What can you find here:
 * [Working with arrays, collection and maps](Working with arrays, collection and maps)
 * [Hierarchical mappings](Hierarchical mappings)
 * [Hints](Hints)
+* [Conversions](Conversions)
 * [Frequently asekd questions](FAQ)
