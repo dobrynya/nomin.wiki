@@ -3,13 +3,13 @@ Introspector is just a factory of PropertyAccessor, MethodInvocation and Instanc
 Currently Nomin provides the following introspectors
 
 * ReflectionIntrospector - 
-It performs getting/setting properties using accessor methods which are called through the Java reflection mechanism. ReflectionIntrospector uses supplied NamingPolicy instance to determine accessor methods. JbNamingPolicy is used by default, this implementation cerresponds the JavaBeans convention. Its InstanceCreator named ReflectionInstanceCreator instantiates objects using Class.newInstance().
+It performs getting/setting properties using accessor methods which are called through the Java reflection mechanism. ReflectionIntrospector uses supplied _NamingPolicy_ instance to determine accessor methods. _JbNamingPolicy_ is used by default, this implementation cerresponds the JavaBeans convention. Its InstanceCreator named _ReflectionInstanceCreator_ instantiates objects using _Class.newInstance()_.
 
 * ExplodingIntrospector -
-It performs getting/setting properties using a class field immediately through through the Java reflection mechanism and may be useful in case when domain object don't provide accessors for their properties. Supplied instance creator is ReflectionInstanceCreator.
+It performs getting/setting properties using a class field immediately through through the Java reflection mechanism and may be useful in case when domain object don't provide accessors for their properties. Supplied instance creator is _ReflectionInstanceCreator_.
 
 * FastIntrospector -
-It performs getting/setting properties and invoking methods using CGLIB FastMethods. It uses supplied NamingPolicy instance to determine accessor methods. FastInstanceCreator instantiates objects using CGLIB FastConstructor. Using FastIntrospector/FastInstanceCreator ensure for increasing performance up to 50% approximately (depends on harware).
+It performs getting/setting properties and invoking methods using CGLIB FastMethods. It uses supplied _NamingPolicy_ instance to determine accessor methods. _FastInstanceCreator_ instantiates objects using CGLIB _FastConstructor_. Using FastIntrospector/FastInstanceCreator ensure for increasing performance up to 50% approximately (depends on harware).
 
 FastIntrospector is not created for you automatically, you have to instantiate it and then you can use created instance in mapping. It was done so not to enforce users to depend on CGLIB. If you are intended to use FastIntrospector just provide CGLIB package on the classpath.
 
