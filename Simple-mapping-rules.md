@@ -23,3 +23,5 @@ a.message = "Just some message"
 b.parsingDate = new Date()
 b.mappedBy = "Nomin"
 ```
+
+Note that a.version and a.message will be set to the specified values during mapping b instance to a instance. And consequently b.parsingDate and b.mappedBy will be set during mapping a instance to b instance. Parts of mapping rules on the right are calculated only once during parsing a mapping, i.e. b.parsingDate will not be recalculated every time during mapping.
