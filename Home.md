@@ -12,4 +12,5 @@ What can you find here:
 * [Mapping cases](Mapping cases)
 * [Context management](Context management)
 * [Pre and postprocessing](Pre and postprocessing)
+* [Error handling](Error handling)
 * [Frequently asekd questions](FAQ)
