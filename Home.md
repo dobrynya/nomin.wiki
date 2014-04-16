@@ -16,4 +16,5 @@ What can you find here:
 * [Using The Nomin Mapper in mappings](Using The Nomin Mapper in mappings)
 * [Automapping facility](Automapping facility)
 * [Introspectors](Introspectors)
+* [Caching mapped instances](Caching mapped instances)
 * [Frequently asekd questions](FAQ)
