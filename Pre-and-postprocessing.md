@@ -3,23 +3,25 @@ Often there is something else we should do with our entities before or after the
 ```groovy
 mappingFor a: Person, b: Employee
 
-  beforeAtoB {
-    // before mapping we need to check whether current user has permissions to work with a Person being mapped
-    securityService.checkUserRightsToAccessPerson(a)
-  }
+beforeAtoB {
+  // before mapping we need to check whether current user has permissions to work with a Person being mapped
+  securityService.checkUserRightsToAccessPerson(a)
+}
 
-  beforeBtoA {
-    // before mapping Employee to Person we should notify logService
-    logService.logStartingImport(securityService.currentUser)
-  }
+beforeBtoA {
+  // before mapping Employee to Person we should notify logService
+  logService.logStartingImport(securityService.currentUser)
+}
 
-  afterAtoB {
-    // after successful mapping we should register accessing a Person
-    securityService.registerAccessToPerson(a)
-  }
+afterAtoB {
+  // after successful mapping we should register accessing a Person
+  securityService.registerAccessToPerson(a)
+}
 
-  afterBtoA {
-    // after successful mapping we should log importing an Employee
-    logService.logImportingEmployee(b, securityService.currentUser)
-  }
+afterBtoA {
+  // after successful mapping we should log importing an Employee
+  logService.logImportingEmployee(b, securityService.currentUser)
+}
 ```
+
+Well, that's all.
