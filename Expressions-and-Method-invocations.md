@@ -1,0 +1,1 @@
+When it's not enough of usual mapping rules you can use expressions to calculate some properties. Expressions are nothing else as [Groovy closures](http://groovy.codehaus.org/Closures). They are calculated during mapping and can access mapping context, **a** and **b** instances.
