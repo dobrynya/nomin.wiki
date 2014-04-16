@@ -29,3 +29,26 @@ I think you got the idea :) Please don't confuse the order of elements in pairs,
 But it's not all what Nomin provides to you. You are able to define custom conversions using [Groovy closures](http://groovy.codehaus.org/Closures). It's amazing and very powerful feature. You can do anything you desire. No need to create classes, implement interfaces. You place the code performing conversion right there where it's applied.
 
 As the only parameter a closure gets a value that should be converted to an appropriate value for the target property. Let's rewrite the previous conversion using closures.
+
+```groovy
+a.gender = b.details.sex
+convert to_a: { sex -> sex ? Gender.MALE : Gender.FEMALE }, to_b: { gender -> gender == Gender.MALE }
+```
+
+You can also make expressions more concise using Groovy implicit variable it which refers the only parameter instead of declaring parameter list. To use or not to use it instead of defining the parameter depends on a person's preferences.
+
+```groovy
+a.gender = b.details.sex
+convert to_a: { it ? Gender.MALE : Gender.FEMALE }, to_b: { it == Gender.MALE }
+```
+
+The next example demonstrates how we can use a service to perform conversions. How to make available services and other components in closures will be discussed more detailed in the rest of this guide. Here you need to know that you can access mapping sides referencing to a and b.
+
+```groovy
+mappingFor a: Internal, b: External
+a.internalId = b.externalId
+convert to_a: { extId -> idService.resolveExternalId(extId, b) },
+        to_b: { intId -> idService.resolveInternalId(intId, a) }
+```
+
+I hope these features help you a lot :)
