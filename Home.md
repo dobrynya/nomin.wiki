@@ -19,3 +19,4 @@ What can you find here:
 * [Caching mapped instances](Caching mapped instances)
 * [Logging](Logging)
 * [Frequently asekd questions](FAQ)
+* [Release notes](Release notes)
