@@ -9,4 +9,5 @@ What can you find here:
 * [Conversions](Conversions)
 * [Expressions and Method invocations](Expressions and Method invocations)
 * [Using Object's methods in mappings](Using Object's methods in mappings)
+* [Mapping cases](Mapping cases)
 * [Frequently asekd questions](FAQ)
