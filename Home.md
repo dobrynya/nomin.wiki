@@ -10,4 +10,5 @@ What can you find here:
 * [Expressions and Method invocations](Expressions and Method invocations)
 * [Using Object's methods in mappings](Using Object's methods in mappings)
 * [Mapping cases](Mapping cases)
+* [Context management](Context management)
 * [Frequently asekd questions](FAQ)
