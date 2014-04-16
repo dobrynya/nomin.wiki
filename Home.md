@@ -8,4 +8,5 @@ What can you find here:
 * [Hints](Hints)
 * [Conversions](Conversions)
 * [Expressions and Method invocations](Expressions and Method invocations)
+* [Using Object's methods in mappings](Using Object's methods in mappings)
 * [Frequently asekd questions](FAQ)
