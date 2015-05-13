@@ -9,12 +9,12 @@ Sometimes you need to merge several collections into one collection/array as fol
 
 ```groovy
 // oneway as it is an expression
-a.persons = { b.parents + b.children } // List<Person> <-> List<Parent> + List<Child>
+a.persons = { b.parents + b.children } // List<Person> -> List<Parent> + List<Child>
 
 // reverse expressions if required
 def isChild = { it -> it.children.isEmpty()} // a function to determine what the person is
-b.children = { a.persons.filter {isChild(it)}}
-b.parents = { a.persons.filter {!isChild(it)}}
+b.children = { a.persons.filter {isChild(it)}} // List<Child> <- List<Person> filtered by the function isChild
+b.parents = { a.persons.filter {!isChild(it)}} // List<Parent> <- List<Person> filtered by the function !isChild
 ```
 
 We can access elements of a array/collection/map defining an index/key in square braces. When a Collection/Set is accessed by index the required element is retrieve using collection's iterator.
