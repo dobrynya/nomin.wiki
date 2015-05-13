@@ -5,7 +5,7 @@ a.children = b.details.kids      // List<Child> <-> Set<Kid>
 a.options = b.details.properties // Map<String, Object> <-> Map<Integer, Object>
 ```
 
-Sometimes you need to merge several collections as follows
+Sometimes you need to merge several collections into one collection/array as follows
 
 ```groovy
 // oneway as it is an expression
