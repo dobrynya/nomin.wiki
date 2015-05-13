@@ -11,8 +11,8 @@ Sometimes you need to merge several collections as follows
 // oneway as it is an expression
 a.persons = { b.parents + b.children } // List<Person> <-> List<Parent> + List<Child>
 
-// reverse expressions
-def isChild = { it -> it.children.isEmpty() } // a function to determine what the person is
+// reverse expressions if required
+def isChild = { it -> it.children.isEmpty()} // a function to determine what the person is
 b.children = { a.persons.filter {isChild(it)}}
 b.parents = { a.persons.filter {!isChild(it)}}
 ```
