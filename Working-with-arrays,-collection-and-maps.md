@@ -5,6 +5,18 @@ a.children = b.details.kids      // List<Child> <-> Set<Kid>
 a.options = b.details.properties // Map<String, Object> <-> Map<Integer, Object>
 ```
 
+Sometimes you need to merge several collections as follows
+
+```groovy
+// oneway as it is an expression
+a.persons = { b.parents + b.children } // List<Person> <-> List<Parent> + List<Child>
+
+// reverse expressions
+def isChild = { it -> it.children.isEmpty() } // a function to determine what the person is
+b.children = { a.persons.filter {isChild(it)}}
+b.parents = { a.persons.filter {!isChild(it)}}
+```
+
 We can access elements of a array/collection/map defining an index/key in square braces. When a Collection/Set is accessed by index the required element is retrieve using collection's iterator.
 
 ```groovy
